@@ -1,7 +1,11 @@
 # Manuais
 [Manual de Biofabricação com Fungos](http://biofab.cl/wp-content/uploads/2019/05/Manual-Biofab.pdf)
 
-[Biomateriais](https://sungmykim.com/portfolio/biomaterial-experiments/)
+[Receita Materiom - Spawn](https://materiom.org/ingredient/46)
+
+[Receita Materiom - Biomaterial de Casca de Nozes e Micélio](https://materiom.org/recipe/33)
+
+[Tutorial de Biomateriais](https://sungmykim.com/portfolio/biomaterial-experiments/)
 
 # Artigos
 [Materiais Avançados do Micélio Fúngico: Fabricação e Ajuste de Propriedades Físicas](https://www.nature.com/articles/srep41292)
