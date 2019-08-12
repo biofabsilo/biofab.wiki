@@ -72,3 +72,26 @@ Não conseguiremos os blocos de micélio para sexta, pois não teremos carona ho
 Tivemos, então, que repensar nossas oficinas. Ontem começamos a extrair pigmentos naturais - juçara, repolho roxo, flores etc. Decidimos que vamos fazer uma oficina de pintura com estas cores. Além disso, mostraremos os fungos catados na mata, nossa incubadora e os kombuchás. Também faremos experimentações com a termoformadora, a partir de objetos naturais - porongos, troncos etc. A linhaça que fervemos anteontem será misturada aos resíduos que catamos nos bosques também - fibras de bambu, folhas de juçara, grama etc - e a colocaremos no sol para secar, em um processo bem experimental de biomateriais (nenhum de nós do grupo trabalhou com linhaça).
 Descemos nosso material da casa de Cíntia - onde há uma cozinha experimental - para o Top Club, centralizando tudo para a exposição.
 Trabalhamos também na estruturação dos nossos vídeos. Um, mais geral, contará uma história sobre os biomateriais miceliais. Os outros tratarão de pequenos tutoriais de biofabricação - sobre kombuchá e micélios. Por fim, Camila sugeriu que fizéssemos um terceiro vídeo, ao final do laboratório Interactivos?19, com takes de cada colaborador do grupo falando sobre sua experiência e a importância de pensar, produzir e pesquisar biomateriais.
+
+9.8.19
+
+No sábado pela manhã, tivemos a visita de cerca de 10 alunos da escola da Serrinha do Alambari, acompanhados de 2 professoras.
+Nossa apresentação foi um sucesso. As estações funcionaram bem; percebo que o que as crianças mais gostaram foi de pintar com os pigmentos naturais. Nos surpreendemos com alguns que, ao provar kombuchá pela primeira vez, adoraram muito! O grupo era bem dividido entre crianças que ficaram mais na observação e outras mais questionadoras. A mensagem que quisemos deixar mais marcada foi a de que eles tentassem olhar para um cogumelo e ver além de sua função de reciclador - foi dessa forma que alguém decidiu começar a biofabricar com cogumelos - , ou observar um scoby de kombuchá e não ficar restrito à sua propriedade fermentadora - foi assim que alguém desidratou um scoby pela primeira vez e percebeu que, com ele, poderia fazer um biocouro.
+Demoramos mais que o previsto - cerca de uma hora. Depois que finalizamos, as crianças seguiram para as práticas dos outros grupos. 
+Às 13h, seguimos para uma roda de reunião geral.
+Conseguimos marcar a visita ao produtor de cogumelos, em Mauá, para hoje, às 15h. Logo, precisaríamos sair do Top Clube às 13h30 para conseguir chegar lá na hora.
+Almoçamos e saímos rumo ao produtor. A Serra da Mantiqueira é lindíssima de ver de dia.
+Chegando ao produtor, Márcio, conhecemos o galpão onde produz seus cogumelos - ostra rosa, ostra branco e shimeji. O local era isolado, com fluxo de ar constante (para remover CO2, que atrasa o crescimento dos cogumelos) e liberação constante de água, por um ventilador umidificante (a umidade ideal para o crescimento dos cogumelos é entre 90-95%).
+Também conhecemos seu corredor de pasteurização, por onde a produção começa. É uma sala comprida, conectada à uma caldeira, onde o capim seco (substrato regional utilizado por Márcio) é posto para eliminação de microrganismos. Devido às dimensões da sala, a serragem fica entre 12-14 dias em processo de pasteurização.
+Após isso, ela é transferida para sacos pretos furados homogeneamente, e fechado. A ideia é que os cogumelos crescem onde há oxigênio; logo, surgirão nos espaços furados. Não se pode amarrar os sacos de uma maneira muito frouxa, pois senão podem se formar bolhas de oxigênio, resultando no brotamento de cogumelos dentro do saco, e não nos buracos feitos anteriormente - o que não é ideal para a colheita, visto que ela é feita cortando os cogumelos dos furos. Os cogumelos demoram cerca de 2-3 meses para crescer.
+Fazia pouco tempo que Márcio tinha descartado blocos de micélio de sua produção - nosso material essencial para a biofabricação. Ele nos forneceu 9 sacos de substrato, com cerca de 7 kg cada um! 
+Com o material que temos agora, conseguiremos produzir peças legais de biofabricação até o final do laboratório.
+
+
+10.8.19
+
+Hoje, sábado, começamos a estruturar nosso método de trabalho com os blocos de micélio. 
+Iremos produzir moldes para seu crescimento - uma caixa de papelão, em formato de placa; outros resultantes da termoformadora.
+Cataremos os micélios dos sacos, separando a palha que não serve do bloco de micélio em si.
+Utilizaremos uma quantidade elevada de micélio para o substrato, visto que não temos muito tempo para seu crescimento. Vamos usar os resíduos que conseguimos na mata - folhas e palha.
+Conseguimos também glicerina e ágar, e faremos testes de outros tipos de biomateriais com essas substâncias. Pensamos em algo misturando linhaça (propriedade pegajosa) e café (resíduo da cozinha).
