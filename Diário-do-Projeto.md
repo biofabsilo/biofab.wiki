@@ -95,3 +95,20 @@ Iremos produzir moldes para seu crescimento - uma caixa de papelão, em formato 
 Cataremos os micélios dos sacos, separando a palha que não serve do bloco de micélio em si.
 Utilizaremos uma quantidade elevada de micélio para o substrato, visto que não temos muito tempo para seu crescimento. Vamos usar os resíduos que conseguimos na mata - folhas e palha.
 Conseguimos também glicerina e ágar, e faremos testes de outros tipos de biomateriais com essas substâncias. Pensamos em algo misturando linhaça (propriedade pegajosa) e café (resíduo da cozinha).
+
+
+12.8.19
+
+Na segunda-feira pela manhã, tivemos a visita de uma outra escola da região; dessa vez, quilombola. Foram menos crianças do que na última visita. 
+Fizemos as mesmas estações da visita anterior. Contudo, não conseguimos fabricar os pincéis de bambu para a nossa oficina de pigmentos naturais, de forma que usamos pedaços de galhos, madeira e flores para substitui-lo.
+Pela tarde, foram feitos testes com glicerina e gelatina sem sabor, para o desenvolvimento de um bioplástico. Também colocamos flores locais no polímero.
+Além disso, criamos novos moldes para estes biomateriais de glicerina serem testados.
+
+
+13.8.19
+
+No dia de ontem, conversei com Katemari Rosa, física e nossa incrível mentora. 
+Ela me trouxe uma visão diferente da que estávamos trabalhando com os biomateriais, que me fez conectar muitos pontos. De trabalhar a retomada, a ressignificação e o contexto histórico dos processos. Os biomateriais não fazem parte do conceito de economia circular, pois este pressupõe um ciclo fechado, em que o produto vira a matéria-prima e vice-versa. Não se pode pensar neste tipo de sistema na nossa situação atual. Precisamos pensar na entrada de coisas neste ciclo; no caso, os resíduos - os impactos que causamos no planeta. Não basta pensar em sustentabilidade; é necessário reverter os danos que foram feitos, integrando-os na produção.
+Tivemos uma longa reunião sobre a apresentação que faremos na sexta-feira, na escola da Serrinha. Cada um do grupo estava pensando em uma abordagem diferente, o que resultou em discussões intensas sobre nossos objetivos com o projeto. Um dos problemas centrais foi como expor a filosofia por trás dos biomateriais, fazendo despertar a sensibilidade dos alunos e professores. Não queríamos que as oficinas propostas fossem somente práticas técnicas para os alunos. 
+Mais tarde, Katemari se reuniu com todos do grupo, a fim de nos ajudar a organizar o material e a apresentação na escola. justamente para conseguir ser sensível na transmissão de nossa mensagem. 
+Por fim, decidimos que vamos fazer oficinas práticas e cartilhas sobre kombuchá e sobre pigmentos naturais, um texto, em forma de atividade pedagógica, para os professores, e uma apresentação do grupo e do projeto. Os próximos dias serão focados nisto. Vamos secar alguns micélios também, os que cresceram bem.
